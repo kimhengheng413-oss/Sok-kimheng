@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+
+class Student {
+private:
+    int id;
+    string name;
+    int age;
+    string gender;
+    double salary;   // ប្រើ double សម្រាប់ប្រាក់ខែ
+
+public:
+    void input() {
+        cout << "Enter id : ";
+        cin >> id;
+        cout << "Enter Name : ";
+        cin >> name;
+        cout << "Enter age : ";
+        cin >> age;
+        cout << "Enter gender : ";
+        cin >> gender;
+        cout << "Enter Salary : ";
+        cin >> salary;
+    }
+
+    void display() {
+        cout << "\nID : " << id << endl;
+        cout << "\nName : " << name << endl;
+        cout << "\nAge : " << age << endl;
+        cout << "\nGender : " << gender << endl;
+        cout << "\nSalary : " << salary << endl;
+    }
+};
+
+int main() {
+
+    Student Stu;
+    Stu.input();
+    Stu.display();
+
+    return 0;
+}
